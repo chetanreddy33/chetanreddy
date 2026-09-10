@@ -1,1 +1,1 @@
-go init to the git
+go into to the git
